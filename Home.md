@@ -49,6 +49,9 @@ Selain CO2, parameter lain juga perlu diukur untuk menjaga kkehidupan mikroalga.
 * Pupuk
 * Selang
 
+# Our First Hackathon Product
+![](https://dchtm6r471mui.cloudfront.net/hackpad.com_cynrPE3wgPF_p.332809_1425795110050_DSCF6126.JPG)
+
 # Benefit
 * Satu pohon menyerap 20 kg CO2 per tahunnya. Kita dapat memperoleh hal yang sama dengan 350 liter alga. Dengan demikian, Mikroalga dapat mengurangi CO2 dan menghasilkan O2, pada kondisi urban yang padat.
 * Biomassa dari mikroalga dapat dimanfaatkan untuk pangan, medis, dan energi

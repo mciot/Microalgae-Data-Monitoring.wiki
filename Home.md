@@ -82,13 +82,13 @@ Sensor yang digunakan untuk mengukur CO2 yang diabsorpsi oleh user berupa densit
 Dapat dilihat disini: https://github.com/mciot/Microalgae-Data-Monitoring/blob/master/raw.js
  
 # Updates
-Pengkulturan bibit mikroalgae oleh Matin Nuhamunada
-Uji coba DIY density sensor oleh Huda Kurniawan 
-Uji coba sensor CO2 oleh Yakub Fahim Luckyarno dan Matin Nuhamunada
-Persiapan pengiriman data online melalui mikrokontroler oleh Yakub Fahim Luckyarno 
-Pengumpulan data online dan plot oleh Galeh Dp 
-Semua anggota dari tim Mc.IoT bisa hadir di event BDW Hackaton
-Hacking Begins 7/03/2015 13:00 WIB
+* Pengkulturan bibit mikroalgae oleh Matin Nuhamunada
+* Uji coba DIY density sensor oleh Huda Kurniawan 
+* Uji coba sensor CO2 oleh Yakub Fahim Luckyarno dan Matin Nuhamunada
+* Persiapan pengiriman data online melalui mikrokontroler oleh Yakub Fahim Luckyarno 
+* Pengumpulan data online dan plot oleh Galeh Dp 
+* Semua anggota dari tim Mc.IoT bisa hadir di event BDW Hackaton
+* Hacking Begins 7/03/2015 13:00 WIB
  
 # Suggestion 
 Tuliskan saran dan pertanyaan anda untuk tim kami!

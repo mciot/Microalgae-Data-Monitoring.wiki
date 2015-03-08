@@ -52,8 +52,9 @@ Selain CO2, parameter lain juga perlu diukur untuk menjaga kkehidupan mikroalga.
 # Our First Hackathon Product
 ![](https://dchtm6r471mui.cloudfront.net/hackpad.com_cynrPE3wgPF_p.332809_1425795110050_DSCF6126.JPG)
 
-# Online monitoring
-https://plot.ly/~mc.iot/11
+# Online monitoring & SMS report provided by API Telkom
+* Online monitoring dapat dilihat di: https://plot.ly/~mc.iot/11
+* Dengan menggunakan API Telkom, user akan diberi report mengenai seberapa banyak CO2 yang dia serap setiap minggunya.
 
 # Benefit
 * Satu pohon menyerap 20 kg CO2 per tahunnya. Kita dapat memperoleh hal yang sama dengan 350 liter alga. Dengan demikian, Mikroalga dapat mengurangi CO2 dan menghasilkan O2, pada kondisi urban yang padat.

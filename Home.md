@@ -59,6 +59,13 @@ Selain CO2, parameter lain juga perlu diukur untuk menjaga kkehidupan mikroalga.
 * Desain bioreactor untuk urban dengan memperhatikan estetika, misal sebagai Lampu Tidur
 * Pada tahap pengembangan selanjutnya, pengkulturan mikroalga dapat dikembangkan dengan model bisnis sociopreneur. Ditambah dengan adanya IoT, kami dapat memantau kualitas dari mikroalga. Selain itu kami juga dapat mengarahkan pasar (pembeli biomassa mikroalga) kepada pengkultur mikroalga.
 
+# Community Involvement
+* Dengan membuka (open) project ini, tiap masyarakat yang ingin berpartisipasi dapat mendesain Algae Reactornya sendiri.
+* Masyarakat ikut berperan untuk memonitor lingkungan mereka sendiri
+* City Hack: Tiap orang dapat berkontribusi untuk membuat peta pengurangan emisi CO2
+* Project ini diharapkan dapat meningkatkan awareness dan membuat movement untuk mengurangi emisi CO2
+
+
 # Team Profile
 * Huda Kurniawan (Team Leader & Hardware)
 * Galeh Dp (Data Acquisition & Software)
@@ -107,6 +114,7 @@ Dapat dilihat disini: https://github.com/mciot/Microalgae-Data-Monitoring/blob/m
 * Pengumpulan data online dan plot oleh Galeh Dp 
 * Semua anggota dari tim Mc.IoT bisa hadir di event BDW Hackaton
 * Hacking Begins 7/03/2015 13:00 WIB
+* Temperature sensor mengalami arus pendek
  
 # Suggestion 
 Tuliskan saran dan pertanyaan anda untuk tim kami!

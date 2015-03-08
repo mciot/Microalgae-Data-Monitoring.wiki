@@ -61,26 +61,21 @@ Bioreaktor dibuat dari toples bening, sehingga mampu menggunakan cahaya secara o
 Selain untuk mengurangi kontaminasi, tutup bioreaktor merupakan tempat untuk memasang input sensor dan sumber cahaya. Buat lubang sesuai gambar 2. Pada version ini, tutup toples dilubangi dan ditempeli dengan plastik untuk memperoleh permukaan yang datar.
 #### Sumber cahaya
 Sumber cahaya (dipasang pada tutup), dengan menggunakan LED putih 10 watt. Sumber cahaya diatur dengan dimmer, sebagai upaya efisiensi energi. Ketika cahaya terang, maka intensitas cahaya dari LED akan berkurang.
- 
-d.      Input dan exhaust aerator
+#### Input dan exhaust aerator
 Input dari aerator dibuat dari selang dan air valve (lihat gambar)
 
-
-Sensor Hacking Log
+## Sensor Hacking Log
 1. Sensor suhu Celup (stream)
 Sensor suhu celup (submersible) menggunakan DS18B20. Sensor digunakan untuk mengukur suhu dari kultur dan memberikan informasi bagi user mengenai kondisi kultur.
-
 2. Sensor nutrisi
 Sensor nutrisi dibuat dengan melakukan hacking terhadap moist sensor. Moist sensor mengukur konduktivitas berdasarkan kadar air yang ada. Medium mikroalga mengandung pupuk yang kaya akan ion NH3+, dan membuat medium bersifat elektrolit. Selama pertumbuhan, mikroalga akan menyerap NH3+ dari medium, sehingga konduktivitas medium akan menurun. 
-
 3. Sensor CO2
-
 4. Sensor Absorpsi CO2 (Indirect Method)
 Sensor yang digunakan untuk mengukur CO2 yang diabsorpsi oleh user berupa densitometer, atau spektrofotometer yang dibuat dengan menggunakan sumber cahaya berupa LED IR dan Fotodioda
  
-Software Development Log
+## Software Development Log
  
- Updates
+# Updates
 Pengkulturan bibit mikroalgae oleh Matin Nuhamunada
 Uji coba DIY density sensor oleh Huda Kurniawan 
 Uji coba sensor CO2 oleh Yakub Fahim Luckyarno dan Matin Nuhamunada
@@ -89,5 +84,5 @@ Pengumpulan data online dan plot oleh Galeh Dp
 Semua anggota dari tim Mc.IoT bisa hadir di event BDW Hackaton
 Hacking Begins 7/03/2015 13:00 WIB
  
-Suggestion 
+# Suggestion 
 Tuliskan saran dan pertanyaan anda untuk tim kami!

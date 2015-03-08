@@ -1,9 +1,9 @@
 **Team Mc.IoT - (Yogyakarta)**
-Lineups :
-Huda Kurniawan 
-Galeh Dp 
-Yakub Fahim Luckyarno 
-Matin Nuhamunada
+BigData Hackathon Lineups :
+* Huda Kurniawan 
+* Galeh Dp 
+* Yakub Fahim Luckyarno 
+* Matin Nuhamunada
 
 # Problems
 Tingginya emisi gas CO2 telah menjadi permasalahan yang serius di daerah urban seperti Jakarta. Selain membuat suasana kurang nyaman, polusi CO2 juga berdampak buruk bagi kesehatan. Hal ini akan berbahaya jika terjadi di daerah hunian.

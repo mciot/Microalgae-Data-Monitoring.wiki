@@ -18,22 +18,22 @@ Selain CO2, parameter lain juga perlu diukur untuk menjaga kkehidupan mikroalga.
 ![](https://dchtm6r471mui.cloudfront.net/hackpad.com_cynrPE3wgPF_p.332809_1425793253606_Mc.Iot.png)
 
 # Alat & Bahan
-Toples
-Tupperware (Box Donat)
-Cable Ties
-Pompa air
-Aerator
-LED Super Bright
-Ethernet Shield
-Arduino based module
-Temperature sensor
-CO2 sensor
-Power supply
-Photo sensor
-Photo transmitter
-Starter algae
-Pupuk
-Selang
+* Toples
+* Tupperware (Box Donat)
+* Cable Ties
+* Pompa air
+* Aerator
+* LED Super Bright
+* Ethernet Shield
+* Arduino based module
+* Temperature sensor
+* CO2 sensor
+* Power supply
+* Photo sensor
+* Photo transmitter
+* Starter algae
+* Pupuk
+* Selang
 
 # Benefit
 Mikroalga dapat mengurangi CO2 dan menghasilkan O2
@@ -51,9 +51,12 @@ Pada tahap pengembangan selanjutnya, pengkulturan mikroalga dapat dikembangkan d
 ## Hardware Hacking Log
 ### Hacking Box Donat (13.00 – 15.00)
 Box donat berfungsi sebagai wadah electronic component. Tutup box donat dibuat lubang dengan diameter 16 cm untuk menempatkan Bioreaktor.  Lubang kemudian diisi dengan bowl plastik sebagai tempat duduk bioreaktor, berfungsi untuk menjaga keseimbangan dan melindungi komponen elektronik.
+![](https://dchtm6r471mui.cloudfront.net/hackpad.com_cynrPE3wgPF_p.332809_1425766525764_DSCF6062.JPG)
 
 ### Stand Sensor (15.00 – 17.00)
 Stand Sensor dibuat dari karton dengan ukuran seperti pada gambar 1. Desain dibuat supaya bagian Tutup Bioreaktor dapat dibuka/tutup.
+![](https://dchtm6r471mui.cloudfront.net/hackpad.com_cynrPE3wgPF_p.332809_1425766612477_DSCF6059.JPG)
+![](https://dchtm6r471mui.cloudfront.net/hackpad.com_cynrPE3wgPF_p.332809_1425766611414_DSCF6060.JPG)
 
 ### Bioreaktor (v)
 Bioreaktor dibuat dari toples bening, sehingga mampu menggunakan cahaya secara optimal. Usahakan menggunakan toples dengan tutup yang memiliki karet, sehingga meminimalisir kontaminasi kultur alga dari lingkungan. 
@@ -64,6 +67,7 @@ Selain untuk mengurangi kontaminasi, tutup bioreaktor merupakan tempat untuk mem
 Sumber cahaya (dipasang pada tutup), dengan menggunakan LED putih 10 watt. Sumber cahaya diatur dengan dimmer, sebagai upaya efisiensi energi. Ketika cahaya terang, maka intensitas cahaya dari LED akan berkurang.
 #### Input dan exhaust aerator
 Input dari aerator dibuat dari selang dan air valve (lihat gambar)
+![](https://dchtm6r471mui.cloudfront.net/hackpad.com_cynrPE3wgPF_p.332809_1425766712333_DSCF6105.JPG)
 
 ## Sensor Hacking Log
 1. Sensor suhu Celup (stream)

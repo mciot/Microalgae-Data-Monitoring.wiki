@@ -41,10 +41,10 @@ Desain bioreactor untuk urban dengan memperhatikan estetika
 Pada tahap pengembangan selanjutnya, pengkulturan mikroalga dapat dikembangkan dengan model bisnis sociopreneur. Ditambah dengan adanya IoT, kami dapat memantau kualitas dari mikroalga. Selain itu kami juga dapat mengarahkan pasar (pembeli biomassa mikroalga) kepada pengkultur mikroalga.
 
 # Team Profile
-Huda Kurniawan (Team Leader & Hardware)
-Galeh Dp (Data Acquisition & Software)
-Yakub Fahim Luckyarno (Sensor Hacking & Software)
-Matin Nuhamunada (DIYBio & Wet Labs)
+* Huda Kurniawan (Team Leader & Hardware)
+* Galeh Dp (Data Acquisition & Software)
+* Yakub Fahim Luckyarno (Sensor Hacking & Software)
+* Matin Nuhamunada (DIYBio & Wet Labs)
 
 # Log
 ## Hardware Hacking Log

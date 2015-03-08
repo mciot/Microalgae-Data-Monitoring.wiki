@@ -1,0 +1,104 @@
+Team Mc.IoT - (Yogyakarta)
+Lineups :
+Huda Kurniawan 
+Galeh Dp 
+Yakub Fahim Luckyarno 
+Matin Nuhamunada
+
+Problems
+Tingginya emisi gas CO2 telah menjadi permasalahan yang serius di daerah urban seperti Jakarta. Selain membuat suasana kurang nyaman, polusi CO2 juga berdampak buruk bagi kesehatan. Hal ini akan berbahaya jika terjadi di daerah hunian.
+Ironisnya, penyebab dari tingginya emisi gas CO2 berasal dari aktifitas masyarakat urban itu sendiri. Oleh karena itu, menyelesaikan masalah ini merupakan tugas dari tiap individu yang menyumbangkan emisi CO2 ke lingkungan di sekitarnya.
+Lalu, bagaimana kita dapat mengatasinya? Nampaknya gerakan "satu orang satu pohon" sulit untuk dilakukan di daerah urban. Padatnya penduduk tidak menyisakan ruang untuk penghijauan.
+Dengan memanfaatkan mikroalga, masyarakat urban tidak memerlukan lahan untuk melakukan penghijauan. Aqua-culture atau aqua-farming dapat dilakukan dengan memanfaatkan bioreaktor sederhana yang tidak mahal dan ramah lingkungan.
+Dengan demikian, kami mencoba membuat sistem untuk (1) memberikan informasi mengenai tingkat polusi CO2 di daerah tinggal tiap user, (2) mengurangi kadar polusi, dan (3) memberikan informasi mengenai seberapa banyak kadar CO2 yang dikurangi oleh user.
+
+Design
+Objek atau parameter yang akan diukur adalah gas CO2, sehingga sensor yang digunakan adalah sensor CO2. Sensor akan dihubungkan dengan perangkat mikrokontroler, yaitu Arduino, untuk diambil hasil pengukuran dan mengolahnya untuk siap dikirim ke web menggunakan Ethernet Shield. Data akan ditampilkan dalam bentuk grafik dan tabel, sehingga rekaman hasil pengukuran per periode (per jam atau per menit) dapat dilihat pengaruhnya terhadap lingkungan. 
+Selain CO2, parameter lain juga perlu diukur untuk menjaga kkehidupan mikroalga. Parameter yang perlu diukur berupa temperatur, intensitas cahaya, dan densitas mikroalga.
+
+Alat & Bahan
+Toples
+Tupperware (Box Donat)
+Cable Ties
+Pompa air
+Aerator
+LED Super Bright
+Ethernet Shield
+Arduino based module
+Temperature sensor
+CO2 sensor
+Power supply
+Photo sensor
+Photo transmitter
+Starter algae
+Pupuk
+Selang
+
+Benefit
+Mikroalga dapat mengurangi CO2 dan menghasilkan O2
+Biomassa dari mikroalga dapat dimanfaatkan untuk pangan, medis, dan energi
+Desain bioreactor untuk urban dengan memperhatikan estetika
+Pada tahap pengembangan selanjutnya, pengkulturan mikroalga dapat dikembangkan dengan model bisnis sociopreneur. Ditambah dengan adanya IoT, kami dapat memantau kualitas dari mikroalga. Selain itu kami juga dapat mengarahkan pasar (pembeli biomassa mikroalga) kepada pengkultur mikroalga.
+
+Team Profile
+Huda Kurniawan 
+Team Leader
+Hardware
+Galeh Dp 
+Data Acquisition
+Software
+Yakub Fahim Luckyarno 
+Software
+Hardware
+Matin Nuhamunada 
+Biologist
+Researcher
+
+Log
+Hardware Hacking Log
+1.       Hacking Box Donat (13.00 – 15.00)
+Box donat berfungsi sebagai wadah electronic component. Tutup box donat dibuat lubang dengan diameter 16 cm untuk menempatkan Bioreaktor.  Lubang kemudian diisi dengan bowl plastik sebagai tempat duduk bioreaktor, berfungsi untuk menjaga keseimbangan dan melindungi komponen elektronik.
+
+
+2.       Stand Sensor (15.00 – 17.00)
+Stand Sensor dibuat dari karton dengan ukuran seperti pada gambar 1. Desain dibuat supaya bagian Tutup Bioreaktor dapat dibuka/tutup.
+
+
+ 
+3.       Bioreaktor (v)
+Bioreaktor dibuat dari toples bening, sehingga mampu menggunakan cahaya secara optimal. Usahakan menggunakan toples dengan tutup yang memiliki karet, sehingga meminimalisir kontaminasi kultur alga dari lingkungan. 
+ 
+4.       Tutup Bioreaktor (15.00 – 17.00)
+Selain untuk mengurangi kontaminasi, tutup bioreaktor merupakan tempat untuk memasang input sensor dan sumber cahaya. Buat lubang sesuai gambar 2. Pada version ini, tutup toples dilubangi dan ditempeli dengan plastik untuk memperoleh permukaan yang datar.
+ a.       Sumber cahaya
+Sumber cahaya (dipasang pada tutup), dengan menggunakan LED putih 10 watt. Sumber cahaya diatur dengan dimmer, sebagai upaya efisiensi energi. Ketika cahaya terang, maka intensitas cahaya dari LED akan berkurang.
+ 
+d.      Input dan exhaust aerator
+Input dari aerator dibuat dari selang dan air valve (lihat gambar)
+
+
+Sensor Hacking Log
+1. Sensor suhu Celup (stream)
+Sensor suhu celup (submersible) menggunakan DS18B20. Sensor digunakan untuk mengukur suhu dari kultur dan memberikan informasi bagi user mengenai kondisi kultur.
+
+2. Sensor nutrisi
+Sensor nutrisi dibuat dengan melakukan hacking terhadap moist sensor. Moist sensor mengukur konduktivitas berdasarkan kadar air yang ada. Medium mikroalga mengandung pupuk yang kaya akan ion NH3+, dan membuat medium bersifat elektrolit. Selama pertumbuhan, mikroalga akan menyerap NH3+ dari medium, sehingga konduktivitas medium akan menurun. 
+
+3. Sensor CO2
+
+4. Sensor Absorpsi CO2 (Indirect Method)
+Sensor yang digunakan untuk mengukur CO2 yang diabsorpsi oleh user berupa densitometer, atau spektrofotometer yang dibuat dengan menggunakan sumber cahaya berupa LED IR dan Fotodioda
+ 
+Software Development Log
+ 
+ Updates
+Pengkulturan bibit mikroalgae oleh Matin Nuhamunada
+Uji coba DIY density sensor oleh Huda Kurniawan 
+Uji coba sensor CO2 oleh Yakub Fahim Luckyarno dan Matin Nuhamunada
+Persiapan pengiriman data online melalui mikrokontroler oleh Yakub Fahim Luckyarno 
+Pengumpulan data online dan plot oleh Galeh Dp 
+Semua anggota dari tim Mc.IoT bisa hadir di event BDW Hackaton
+Hacking Begins 7/03/2015 13:00 WIB
+ 
+Suggestion 
+Tuliskan saran dan pertanyaan anda untuk tim kami!

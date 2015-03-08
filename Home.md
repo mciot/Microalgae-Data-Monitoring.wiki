@@ -12,7 +12,25 @@ Lalu, bagaimana kita dapat mengatasinya? Nampaknya gerakan "satu orang satu poho
 Dengan memanfaatkan mikroalga, masyarakat urban tidak memerlukan lahan untuk melakukan penghijauan. Aqua-culture atau aqua-farming dapat dilakukan dengan memanfaatkan bioreaktor sederhana yang tidak mahal dan ramah lingkungan.
 Dengan demikian, kami mencoba membuat sistem untuk (1) memberikan informasi mengenai tingkat polusi CO2 di daerah tinggal tiap user, (2) mengurangi kadar polusi, dan (3) memberikan informasi mengenai seberapa banyak kadar CO2 yang dikurangi oleh user.
 
+# Aim
+Project ini dibuat untuk mengajak masyarakat memonitoring kondisi udara sekitar dan turut serta berkontribusi menyerap emisi CO2 dengan membuat DIY Algae Reactor 
+
+#Ideate
+The idea of this project is:
+* Involve crowd
+* Assess personal environment condition
+* Reduce personal CO2 emission
+* Use less space
+* Give information to people, how is their environment condition and what they can do with it.
+
 # Design
+Kami membuat sistem monitoring untuk DIY Algae Reactor / Carbon eater. Sensor yang dibuat dan digunakan yaitu:
+* CO2 absorption sensor via DIY Spektrofotometri 
+* Nutrient sensor via Moist sensor hack
+* Temperature monitoring
+* Environmental CO2
+* Cahaya lingkungan (dimmer)
+
 Objek atau parameter yang akan diukur adalah gas CO2, sehingga sensor yang digunakan adalah sensor CO2. Sensor akan dihubungkan dengan perangkat mikrokontroler, yaitu Arduino, untuk diambil hasil pengukuran dan mengolahnya untuk siap dikirim ke web menggunakan Ethernet Shield. Data akan ditampilkan dalam bentuk grafik dan tabel, sehingga rekaman hasil pengukuran per periode (per jam atau per menit) dapat dilihat pengaruhnya terhadap lingkungan. 
 Selain CO2, parameter lain juga perlu diukur untuk menjaga kkehidupan mikroalga. Parameter yang perlu diukur berupa temperatur, intensitas cahaya, dan densitas mikroalga.
 ![](https://dchtm6r471mui.cloudfront.net/hackpad.com_cynrPE3wgPF_p.332809_1425793253606_Mc.Iot.png)
@@ -36,10 +54,10 @@ Selain CO2, parameter lain juga perlu diukur untuk menjaga kkehidupan mikroalga.
 * Selang
 
 # Benefit
-Mikroalga dapat mengurangi CO2 dan menghasilkan O2
-Biomassa dari mikroalga dapat dimanfaatkan untuk pangan, medis, dan energi
-Desain bioreactor untuk urban dengan memperhatikan estetika
-Pada tahap pengembangan selanjutnya, pengkulturan mikroalga dapat dikembangkan dengan model bisnis sociopreneur. Ditambah dengan adanya IoT, kami dapat memantau kualitas dari mikroalga. Selain itu kami juga dapat mengarahkan pasar (pembeli biomassa mikroalga) kepada pengkultur mikroalga.
+* Satu pohon menyerap 20 kg CO2 per tahunnya. Kita dapat memperoleh hal yang sama dengan 350 liter alga. Dengan demikian, Mikroalga dapat mengurangi CO2 dan menghasilkan O2, pada kondisi urban yang padat.
+* Biomassa dari mikroalga dapat dimanfaatkan untuk pangan, medis, dan energi
+* Desain bioreactor untuk urban dengan memperhatikan estetika, misal sebagai Lampu Tidur
+* Pada tahap pengembangan selanjutnya, pengkulturan mikroalga dapat dikembangkan dengan model bisnis sociopreneur. Ditambah dengan adanya IoT, kami dapat memantau kualitas dari mikroalga. Selain itu kami juga dapat mengarahkan pasar (pembeli biomassa mikroalga) kepada pengkultur mikroalga.
 
 # Team Profile
 * Huda Kurniawan (Team Leader & Hardware)

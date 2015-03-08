@@ -15,6 +15,7 @@ Dengan demikian, kami mencoba membuat sistem untuk (1) memberikan informasi meng
 # Design
 Objek atau parameter yang akan diukur adalah gas CO2, sehingga sensor yang digunakan adalah sensor CO2. Sensor akan dihubungkan dengan perangkat mikrokontroler, yaitu Arduino, untuk diambil hasil pengukuran dan mengolahnya untuk siap dikirim ke web menggunakan Ethernet Shield. Data akan ditampilkan dalam bentuk grafik dan tabel, sehingga rekaman hasil pengukuran per periode (per jam atau per menit) dapat dilihat pengaruhnya terhadap lingkungan. 
 Selain CO2, parameter lain juga perlu diukur untuk menjaga kkehidupan mikroalga. Parameter yang perlu diukur berupa temperatur, intensitas cahaya, dan densitas mikroalga.
+![](https://dchtm6r471mui.cloudfront.net/hackpad.com_cynrPE3wgPF_p.332809_1425793253606_Mc.Iot.png)
 
 # Alat & Bahan
 Toples

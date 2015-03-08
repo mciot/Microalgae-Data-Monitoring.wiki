@@ -79,6 +79,7 @@ Sensor nutrisi dibuat dengan melakukan hacking terhadap moist sensor. Moist sens
 Sensor yang digunakan untuk mengukur CO2 yang diabsorpsi oleh user berupa densitometer, atau spektrofotometer yang dibuat dengan menggunakan sumber cahaya berupa LED IR dan Fotodioda
  
 ## Software Development Log
+Dapat dilihat disini: https://github.com/mciot/Microalgae-Data-Monitoring/blob/master/raw.js
  
 # Updates
 Pengkulturan bibit mikroalgae oleh Matin Nuhamunada
